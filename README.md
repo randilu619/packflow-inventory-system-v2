@@ -4,7 +4,7 @@ A full-stack inventory and stock management platform consisting of a Spring Boot
 
 ## Repository Structure
 
-
+```text
 Inventory management system/
 ├── inventory_stock_management_java/   # Backend (Spring Boot, MyBatis-Plus, MySQL, Redis, JWT)
 ├── inventory-frontend/                # Admin Web Portal (Vue 3, Pinia, Vue Router, Element Plus)
