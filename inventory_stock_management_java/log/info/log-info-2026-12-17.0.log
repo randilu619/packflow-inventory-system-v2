@@ -1,0 +1,801 @@
+2026-12-17 07:46:11.133 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 10236 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-17 07:46:11.141 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-17 07:46:15.408 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-17 07:46:15.408 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-17 07:46:15.409 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-17 07:46:16.297 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-17 07:46:18.402 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-17 07:46:18.418 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-17 07:46:18.418 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-17 07:46:18.419 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-17 07:46:18.420 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-17 07:46:18.420 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-17 07:46:18.420 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-17 07:46:18.420 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@1304e0d7
+2026-12-17 07:46:18.754 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-17 07:46:21.649 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-17 07:46:22.555 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-17 07:46:22.569 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 12.225 seconds (JVM running for 21.611)
+2026-12-17 07:47:55.281 [http-nio-8082-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17 07:47:56.070 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 07:47:56.070 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 07:48:08.290 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:08.290 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:10.239 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:12.439 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:16.234 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:19.774 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:24.887 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:25.211 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:48:55.205 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:49:25.212 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:49:42.192 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:49:42.194 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:50:12.204 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:50:42.197 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:51:12.203 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:51:42.207 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:52:12.207 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:52:42.199 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:53:12.210 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:53:42.198 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:54:12.195 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:54:42.209 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:55:12.212 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:55:42.200 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:56:12.205 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:56:42.203 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:57:12.202 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:57:42.201 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:58:12.212 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:58:42.199 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:59:12.205 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 07:59:42.199 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:00:12.429 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:00:42.432 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:01:43.443 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:02:44.457 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:03:45.440 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 08:04:46.448 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:05:47.453 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:06:48.433 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:07:49.436 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:08:50.451 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:09:51.448 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:10:48.263 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:11:12.438 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:11:42.212 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:12:12.199 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:12:42.208 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:13:12.209 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:13:42.202 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:14:12.191 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:14:42.205 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:15:12.207 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:15:42.201 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:16:12.202 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:16:42.203 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:17:12.207 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:17:42.196 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:18:12.210 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:18:42.206 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:19:12.211 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 08:19:42.211 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:20:12.210 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:20:42.197 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:21:12.192 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:21:13.685 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:21:13.701 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:21:17.502 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:21:40.483 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:21:40.484 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:22:11.428 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:22:41.435 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:23:11.432 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:23:41.423 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:11.435 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:40.501 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:45.295 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:45.307 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:47.519 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:57.731 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:57.743 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:59.695 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:24:59.702 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:25:01.251 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:25:02.659 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:25:02.664 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:25:10.491 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:25:41.428 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:26:10.488 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:26:41.675 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:26:41.678 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:26:49.127 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:26:49.139 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:26:51.087 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:27:11.693 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:27:41.699 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:27:55.950 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:27:55.979 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:28:11.684 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:28:41.685 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:29:11.685 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:29:42.432 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:30:12.428 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:30:59.428 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:31:36.606 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:31:42.432 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:32:12.433 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:32:59.422 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:33:59.490 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:34:59.445 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 08:35:59.432 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:36:59.434 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:37:59.427 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:38:59.431 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:39:59.432 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:40:59.429 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:41:59.435 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:42:59.438 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:43:59.428 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:44:59.431 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:45:59.434 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 08:46:21.620 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:06:49.090 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 09:06:52.863 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:07:38.689 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:07:38.693 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:08:08.697 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:08:39.430 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:09:09.438 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:09:39.432 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:10:09.439 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:10:12.337 [lettuce-nioEventLoop-4-1] INFO  io.lettuce.core.protocol.CommandHandler - null Unexpected exception during request: java.io.IOException: An existing connection was forcibly closed by the remote host
+java.io.IOException: An existing connection was forcibly closed by the remote host
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:379)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:258)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:722)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:658)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:584)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:496)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:986)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:750)
+2026-12-17 09:10:12.462 [lettuce-eventExecutorLoop-1-4] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2026-12-17 09:10:18.836 [lettuce-eventExecutorLoop-1-7] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 09:10:25.238 [lettuce-eventExecutorLoop-1-4] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 09:10:27.288 [lettuce-nioEventLoop-4-8] INFO  io.lettuce.core.protocol.ReconnectionHandler - Reconnected to localhost:6379
+2026-12-17 09:10:39.431 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 09:10:55.921 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-17 09:10:56.061 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2026-12-17 09:10:56.067 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-17 09:10:56.192 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-17 09:10:56.192 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-17 09:10:56.193 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-17 09:10:56.382 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-17 09:10:56.390 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-17 09:11:00.771 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 9756 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-17 09:11:00.774 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-17 09:11:03.153 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-17 09:11:03.154 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-17 09:11:03.154 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-17 09:11:03.261 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-17 09:11:05.271 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-17 09:11:05.285 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-17 09:11:05.285 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-17 09:11:05.286 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-17 09:11:05.286 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-17 09:11:05.286 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-17 09:11:05.287 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-17 09:11:05.287 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@573aeab2
+2026-12-17 09:11:05.593 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-17 09:11:08.449 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-17 09:11:09.418 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-17 09:11:09.437 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.442 seconds (JVM running for 10.652)
+2026-12-17 09:11:09.497 [http-nio-8082-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17 09:11:10.966 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:11:59.440 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:12:59.429 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:13:59.436 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:14:59.435 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:15:59.428 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:16:40.534 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:16:44.272 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:16:45.599 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:16:49.236 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:16:59.434 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:17:49.840 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:17:59.425 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:18:59.432 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:19:43.127 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:19:46.135 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:19:51.568 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:19:57.933 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:19:59.437 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:20:13.467 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:20:28.496 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:20:59.445 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:21:44.279 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:21:50.324 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:21:51.532 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:21:59.435 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:38.292 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:43.018 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:45.327 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:46.602 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:49.397 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:57.902 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:22:59.433 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:23:59.428 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:24:59.434 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:25:59.453 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 09:26:59.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:27:59.433 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:28:59.434 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:29:59.438 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:30:59.437 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:31:59.431 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:32:59.432 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:33:59.436 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:34:59.426 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:35:23.773 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:35:59.440 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:04.609 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:09.219 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:14.399 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:17.032 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:21.422 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:31.487 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:36:59.429 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:37:59.424 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:12.366 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:18.439 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:20.237 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:22.659 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:32.769 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:34.132 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:38.301 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:40.239 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:42.617 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:44.350 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:46.288 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:52.198 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:38:59.426 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:39:38.239 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:39:43.950 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:39:59.434 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:40:24.287 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:40:31.439 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:40:33.614 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:40:36.738 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:40:39.435 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:40:59.426 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:41:48.857 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 09:41:59.426 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:42:12.886 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:42:16.246 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:42:31.970 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:42:59.422 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:42:59.428 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:43:59.428 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:44:59.435 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:45:59.438 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:46:59.433 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:47:59.433 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:11.471 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:17.869 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:20.450 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:24.335 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:25.325 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:27.282 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:29.669 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:48:39.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:03.301 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:05.526 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:08.700 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:20.164 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:20.170 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:24.048 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:25.601 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:38.696 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:49:46.273 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:50:08.685 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:50:38.714 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:51:09.433 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:51:38.696 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:52:09.428 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:52:39.438 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:53:40.446 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:54:41.439 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:55:39.386 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:55:42.435 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:56:43.440 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:57:44.439 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 09:58:28.861 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:58:45.435 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 09:59:46.455 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:00:47.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:01:10.339 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:01:12.818 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:01:29.651 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:01:48.439 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:02:49.450 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:03:50.435 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:04:51.446 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:05:52.441 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:06:53.441 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:07:54.439 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:08:55.448 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:09:25.639 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:09:56.434 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:10:57.451 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:11:23.152 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:11:29.722 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:11:58.430 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:12:11.881 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:12:21.171 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:12:38.427 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:12:44.607 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 10:12:59.439 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:13:59.435 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:14:59.435 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:15:59.431 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:16:59.431 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:17:59.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:18:59.425 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:19:59.425 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:20:59.432 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:21:59.425 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:22:59.438 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:23:59.432 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:24:59.436 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:25:59.436 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:26:59.431 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:27:59.435 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 10:28:59.432 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:29:59.425 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:30:59.428 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:31:53.967 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:31:59.426 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:32:11.735 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:32:25.338 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:32:28.662 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:32:32.280 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:32:59.421 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:33:59.425 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:34:59.428 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:35:59.436 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:36:59.436 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:37:59.431 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:38:59.430 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:39:59.426 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:40:59.426 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:41:59.435 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:42:59.432 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:43:59.441 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 10:44:59.431 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:45:59.426 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:46:59.424 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:47:59.447 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:48:59.437 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:49:59.427 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:50:59.434 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:51:59.422 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:52:59.423 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:53:59.425 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:54:59.428 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:55:59.430 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:56:59.428 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:57:59.436 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:58:59.429 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 10:59:59.435 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 11:00:59.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:01:59.432 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:02:59.435 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:03:59.437 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:04:59.426 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:05:59.427 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:06:59.452 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:07:59.423 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:08:59.430 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:09:59.435 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:10:59.432 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:11:59.429 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:12:59.432 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:13:59.425 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:14:59.425 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:15:49.415 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 11:16:09.457 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:16:39.422 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:17:40.439 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:18:41.443 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:18:58.881 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:19:01.312 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:19:04.794 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:19:42.426 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:20:43.435 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:21:44.443 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:22:45.446 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:23:46.429 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:24:47.445 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:25:48.445 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:26:49.438 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:27:50.433 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:28:51.435 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:29:52.441 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:30:53.447 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 11:31:54.433 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:32:55.433 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:33:56.435 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:34:57.439 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:35:58.447 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:36:59.438 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:37:59.434 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:38:59.431 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:39:59.429 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:40:59.434 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:41:59.435 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:42:59.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:43:59.424 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:44:59.432 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:45:59.438 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 11:46:59.436 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:47:59.439 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:48:59.426 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:49:59.436 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:50:59.424 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:51:59.436 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:52:59.427 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:53:59.427 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:54:59.425 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:55:59.426 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:56:59.431 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:57:59.434 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:58:59.438 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 11:59:59.433 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:00:59.430 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:01:59.437 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 12:02:59.425 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:03:59.435 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:04:59.425 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:05:59.432 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:06:59.438 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:07:59.441 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:08:59.435 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:09:59.435 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:10:59.426 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:43:46.037 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 12:44:46.431 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:45:47.435 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:49:03.190 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:49:59.432 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:50:59.439 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:51:59.421 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:52:59.428 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:53:59.426 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:54:59.438 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:55:59.435 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:56:59.425 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:57:59.438 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 12:58:59.442 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (5 products, TTL 15 mins)
+2026-12-17 12:59:59.439 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:00:59.438 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:01:59.433 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:02:59.431 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:03:36.604 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:03:39.867 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:03:42.577 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:03:59.422 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:04:03.391 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:04:10.038 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:04:59.426 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:05:33.832 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:05:40.217 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:05:49.595 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:05:59.436 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:06:59.428 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:07:59.437 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:08:59.441 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:09:38.369 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:09:48.307 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:09:56.533 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:10:48.271 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:10:48.273 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:11:37.357 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:11:40.770 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:11:58.529 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:12:01.183 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:12:11.282 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-17 13:12:11.552 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2026-12-17 13:12:11.559 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-17 13:12:11.660 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-17 13:12:11.661 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-17 13:12:11.661 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-17 13:12:11.849 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-17 13:12:11.864 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-17 13:12:24.346 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 15056 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-17 13:12:24.349 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-17 13:12:26.707 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-17 13:12:26.707 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-17 13:12:26.708 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-17 13:12:27.581 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-17 13:12:29.570 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-17 13:12:29.588 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-17 13:12:29.588 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-17 13:12:29.589 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-17 13:12:29.589 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-17 13:12:29.590 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-17 13:12:29.590 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-17 13:12:29.590 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@24a4e2c5
+2026-12-17 13:12:29.885 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-17 13:12:32.776 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-17 13:12:33.791 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-17 13:12:33.808 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 10.213 seconds (JVM running for 19.423)
+2026-12-17 13:13:35.979 [http-nio-8082-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17 13:13:36.680 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:13:36.680 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:13:43.459 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:14:45.107 [http-nio-8082-exec-7] INFO  com.wonder.config.MyMetaHandler - start insert fill ....
+2026-12-17 13:14:45.283 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (6 products, TTL 15 mins)
+2026-12-17 13:14:48.397 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:16:17.101 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:18:46.964 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:18:47.011 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:18:56.675 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:19:14.720 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:19:23.603 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:19:28.194 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:19:42.454 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:19:59.613 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:20:11.789 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:20:18.572 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:20:24.984 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:20:28.684 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:22:01.103 [http-nio-8082-exec-1] INFO  com.wonder.config.MyMetaHandler - start update fill ....
+2026-12-17 13:22:01.156 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:22:14.989 [http-nio-8082-exec-5] INFO  com.wonder.config.MyMetaHandler - start update fill ....
+2026-12-17 13:22:15.025 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:24:39.302 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:24:53.283 [http-nio-8082-exec-2] INFO  com.wonder.config.MyMetaHandler - start insert fill ....
+2026-12-17 13:24:53.346 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:24:55.952 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:24:59.399 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:24:59.442 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:25:00.115 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:25:00.142 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:25:03.016 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:25:32.294 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:25:48.156 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:27:07.845 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:27:18.567 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:27:20.518 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:27:27.682 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:27:47.487 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:28:27.348 [http-nio-8082-exec-4] INFO  com.wonder.config.MyMetaHandler - start insert fill ....
+2026-12-17 13:28:27.389 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (7 products, TTL 15 mins)
+2026-12-17 13:29:05.217 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:29:41.309 [http-nio-8082-exec-3] INFO  com.wonder.config.MyMetaHandler - start insert fill ....
+2026-12-17 13:29:41.348 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 13:29:43.246 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:29:45.288 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:29:45.322 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:29:49.177 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:29:52.127 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:30:05.877 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:30:48.238 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:05.670 [http-nio-8082-exec-6] INFO  com.wonder.config.MyMetaHandler - start insert fill ....
+2026-12-17 13:31:05.705 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:23.762 [http-nio-8082-exec-9] INFO  com.wonder.config.MyMetaHandler - start insert fill ....
+2026-12-17 13:31:23.794 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:25.405 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:27.316 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:27.349 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:30.470 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:31:53.392 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:32:00.254 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:32:08.794 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:32:16.262 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:32:17.884 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:47:34.015 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 13:47:41.287 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 13:47:46.467 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:20.101 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:28.034 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:34.029 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:37.243 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:42.714 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:49.724 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:01:58.605 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:02:02.089 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:02:18.675 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:02:31.102 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:02:42.147 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 14:02:45.784 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:03:06.514 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:25.640 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:28.226 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:32.110 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:33.840 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:36.516 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:52.657 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:04:54.896 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:08:01.682 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:08:10.337 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:08:36.962 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:13:01.050 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:16:16.062 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:16:28.470 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:16:32.865 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:16:35.465 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:16:38.387 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:18:16.957 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 14:20:58.123 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:20:58.127 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:20:58.127 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:20:58.127 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:20:58.127 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:24:53.349 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:26:15.403 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:26:15.408 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:26:20.883 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:26:20.894 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:38:50.541 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 14:39:52.454 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:39:52.461 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:47:06.111 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:47:36.311 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:47:44.283 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:52:55.709 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:53:04.824 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:53:04.828 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:53:06.859 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:53:09.230 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 14:59:47.328 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 14:59:47.331 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 15:00:33.237 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:00:33.237 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:03:12.599 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:03:12.599 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:03:33.200 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:06:04.245 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:06:56.484 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:06:56.485 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:07:27.098 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:09:29.912 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:09:29.912 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:10:29.840 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:10:30.760 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:13:06.126 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:13:06.127 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:14:20.647 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:14:26.555 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:14:27.718 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:16:06.394 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 15:16:14.993 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:16:17.990 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:16:24.759 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:16:36.354 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:18:23.269 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:20:40.330 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:21:11.136 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:21:23.431 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:27:53.848 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:28:04.316 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:28:06.523 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:28:26.086 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:28:33.153 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:28:36.040 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 15:28:38.094 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:20:48.427 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-17 16:20:48.742 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2026-12-17 16:20:48.750 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-17 16:20:48.865 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-17 16:20:48.865 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-17 16:20:48.866 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-17 16:20:49.065 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-17 16:20:49.080 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-17 16:23:07.347 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 15408 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-17 16:23:07.352 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-17 16:23:09.689 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-17 16:23:09.690 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-17 16:23:09.690 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-17 16:23:09.776 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-17 16:23:11.622 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-17 16:23:11.633 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-17 16:23:11.633 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-17 16:23:11.634 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-17 16:23:11.635 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-17 16:23:11.635 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-17 16:23:11.635 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-17 16:23:11.635 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@433ef204
+2026-12-17 16:23:11.886 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-17 16:23:14.601 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-17 16:23:15.536 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-17 16:23:15.550 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 8.937 seconds (JVM running for 9.744)
+2026-12-17 16:24:23.580 [http-nio-8082-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-17 16:24:24.875 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 16:24:29.641 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:24:45.457 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:27:26.351 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:27:36.533 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:27:36.574 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:36:42.230 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:36:42.240 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:36:57.961 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:36:57.961 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:36:59.859 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 16:37:03.692 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:00:17.074 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 17:00:22.837 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:00:22.840 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:00:41.168 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:02:08.153 [lettuce-nioEventLoop-4-1] INFO  io.lettuce.core.protocol.CommandHandler - null Unexpected exception during request: java.io.IOException: An existing connection was forcibly closed by the remote host
+java.io.IOException: An existing connection was forcibly closed by the remote host
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:379)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:258)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:722)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:658)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:584)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:496)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:986)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:750)
+2026-12-17 17:02:08.186 [lettuce-eventExecutorLoop-1-5] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2026-12-17 17:02:14.488 [lettuce-eventExecutorLoop-1-8] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:02:20.889 [lettuce-eventExecutorLoop-1-5] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:02:27.987 [lettuce-eventExecutorLoop-1-3] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:02:35.285 [lettuce-eventExecutorLoop-1-8] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:02:41.483 [lettuce-eventExecutorLoop-1-4] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:02:51.784 [lettuce-eventExecutorLoop-1-7] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:03:10.319 [lettuce-eventExecutorLoop-1-1] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost:6379
+2026-12-17 17:03:10.325 [lettuce-nioEventLoop-4-8] INFO  io.lettuce.core.protocol.ReconnectionHandler - Reconnected to localhost:6379
+2026-12-17 17:03:15.491 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (8 products, TTL 15 mins)
+2026-12-17 17:03:19.239 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:03:27.087 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:03:52.357 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:08:58.977 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-17 17:09:00.031 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2

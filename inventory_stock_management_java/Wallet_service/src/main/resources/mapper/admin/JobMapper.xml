@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.JobDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.Job">
+		<id column="job_id" property="job_id" />
+	    <result column="job_name" property="job_name" />	
+	    <result column="job_group" property="job_group" />	
+	    <result column="module" property="module" />	
+	    <result column="invoke_target" property="invoke_target" />	
+	    <result column="cron_expression" property="cron_expression" />	
+	    <result column="misfire_policy" property="misfire_policy" />	
+	    <result column="concurrent" property="concurrent" />	
+	    <result column="status" property="status" />	
+	    <result column="create_by" property="create_by" />	
+	    <result column="create_time" property="create_time" />	
+	    <result column="update_by" property="update_by" />	
+	    <result column="update_time" property="update_time" />	
+	    <result column="remark" property="remark" />
+	    <result column="version" property="version" />	
+	</resultMap>
+	<sql id="Base_Column_List">
+		job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version
+	</sql>
+</mapper>

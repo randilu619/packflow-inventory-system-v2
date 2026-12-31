@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysLogDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysLog">
+		<id column="id" property="id" />
+		<id column="application_name" property="application_name" />
+		<id column="username" property="username" />
+		<id column="url" property="url" />
+		<id column="ip" property="ip" />
+		<id column="useragent" property="useragent" />
+		<id column="content" property="content" />
+		<id column="errmsg" property="errmsg" />
+		<id column="create_time" property="create_time" />
+		<id column="type" property="type" />
+		<id column="times" property="times" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		id, application_name, username, url, ip, useragent, content, errmsg, create_time, type, times
+	</sql>
+
+</mapper>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysApplicationDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysApplication">
+		<id column="app_id" property="app_id" />
+		<id column="application_name" property="application_name" />
+		<id column="app_dir" property="app_dir" />
+		<id column="status" property="status" />
+		<id column="app_type" property="app_type" />
+		<id column="login_table" property="login_table" />
+		<id column="login_fields" property="login_fields" />
+		<id column="domain" property="domain" />
+		<id column="pk" property="pk" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		app_id, application_name, app_dir, status, app_type, login_table, login_fields, domain, pk
+	</sql>
+
+</mapper>

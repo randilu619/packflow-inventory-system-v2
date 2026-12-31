@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysAdminDao">
+
+	<resultMap id="BaseResultMap"
+		type="com.wonder.admin.domain.SysAdmin">
+		<id column="user_id" property="user_id" />
+		<result column="name" property="name" />
+		<result column="user" property="user" />
+		<result column="pwd" property="pwd" />
+		<result column="google_secret" property="google_secret" />
+		<result column="role_id" property="role_id" />
+		<result column="note" property="note" />
+		<result column="type" property="type" />
+		<result column="status" property="status" />
+		<result column="is_caller" property="is_caller" />
+		<result column="create_time" property="create_time" />
+		<result column="update_time" property="update_time" />
+		<result column="role_name" property="role_name" />
+<!-- 		<association property="role" column="role_id"
+			javaType="com.wonder.admin.domain.SysRole"
+			resultMap="roleResult" /> -->
+	</resultMap>
+
+	<resultMap id="roleResult"
+		type="com.wonder.admin.domain.SysRole">
+		<id property="role_id" column="role_id" />
+		<result property="role_name" column="name" />
+	</resultMap>
+
+	<sql id="selectAdmin">
+		select a.user_id, a.name, a.user, a.pwd, a.google_secret, a.role_id, a.note,
+		a.type, a.status,a.is_caller, a.create_time,a.update_time,r.name as role_name
+		from sys_admin a left join sys_role r on a.role_id=r.role_id
+	</sql>
+
+	<sql id="Base_Column_List">
+		user_id, name, user, pwd, google_secret, role_id, note,
+		type, status, is_caller,create_time
+	</sql>
+
+	<select id="selectAdminList"
+		resultType="com.wonder.admin.domain.SysAdmin"
+		parameterType="com.wonder.admin.request.SysAdminRequest"
+		resultMap="BaseResultMap">
+		<include refid="selectAdmin" />
+		where 1 =1 
+		<if test="sysAdmin.user != null and sysAdmin.user != ''">
+			AND a.user like concat('%', #{sysAdmin.user}, '%')
+		</if>
+		<if test="sysAdmin.status != null and sysAdmin.status != ''">
+			AND a.status = #{sysAdmin.status}
+		</if>
+		<if test="sysAdmin.type != null and sysAdmin.type != ''">
+			AND a.type = #{sysAdmin.type}
+		</if>
+		<if test="sysAdmin.role_id != null and sysAdmin.role_id != ''">
+			AND a.role_id = #{sysAdmin.role_id}
+		</if>
+		<if test="sysAdmin.name != null and sysAdmin.name != ''">
+			AND a.name like concat('%', #{sysAdmin.name}, '%')
+		</if>
+		
+
+	</select>
+
+	<select id="selectAdminByUser" parameterType="String"
+		resultType="com.wonder.admin.domain.SysAdmin"
+		resultMap="BaseResultMap">
+		<include refid="selectAdmin" />
+		where user = #{user}
+	</select>
+
+	<select id="selectAdminByUserPassword" parameterType="String"
+		resultType="com.wonder.admin.domain.SysAdmin"
+		resultMap="BaseResultMap">
+		select
+		<include refid="Base_Column_List" />
+		from sys_admin
+		where user = #{user} and pwd=#{pwd}
+	</select>
+
+</mapper>

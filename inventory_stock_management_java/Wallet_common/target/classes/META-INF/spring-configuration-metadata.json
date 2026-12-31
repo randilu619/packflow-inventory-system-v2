@@ -1,0 +1,42 @@
+{
+  "groups": [
+    {
+      "name": "wonder",
+      "type": "com.wonder.common.config.WonderConfig",
+      "sourceType": "com.wonder.common.config.WonderConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "wonder.copyright-year",
+      "type": "java.lang.String",
+      "description": "版权年份",
+      "sourceType": "com.wonder.common.config.WonderConfig"
+    },
+    {
+      "name": "wonder.demo-enabled",
+      "type": "java.lang.Boolean",
+      "description": "实例演示开关",
+      "sourceType": "com.wonder.common.config.WonderConfig"
+    },
+    {
+      "name": "wonder.description",
+      "type": "java.lang.String",
+      "description": "项目说明",
+      "sourceType": "com.wonder.common.config.WonderConfig"
+    },
+    {
+      "name": "wonder.name",
+      "type": "java.lang.String",
+      "description": "项目名称",
+      "sourceType": "com.wonder.common.config.WonderConfig"
+    },
+    {
+      "name": "wonder.version",
+      "type": "java.lang.String",
+      "description": "版本",
+      "sourceType": "com.wonder.common.config.WonderConfig"
+    }
+  ],
+  "hints": []
+}

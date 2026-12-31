@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.I118Dao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.I118">
+		<id column="id" property="id" />
+	    <result column="message_id" property="message_id" />	
+	    <result column="name" property="name" />	
+	    <result column="type" property="type" />	
+	    <result column="use_way" property="use_way" />	
+	    <result column="controller" property="controller" />	
+	    <result column="original_id" property="original_id" />	
+	    <result column="language_zh" property="language_zh" />	
+	    <result column="language_en" property="language_en" />	
+	    <result column="language_ja" property="language_ja" />	
+	    <result column="language_01" property="language_01" />	
+	    <result column="language_02" property="language_02" />	
+	    <result column="language_03" property="language_03" />	
+	    <result column="language_04" property="language_04" />	
+	    <result column="language_05" property="language_05" />	
+	    <result column="language_06" property="language_06" />	
+	    <result column="create_time" property="create_time" />	
+	</resultMap>
+	<sql id="Base_Column_List">
+		id,message_id,name,type,use_way,controller,original_id,language_zh,language_en,language_ja,language_01,language_02,language_03,language_04,language_05,language_06,create_time
+	</sql>
+</mapper>

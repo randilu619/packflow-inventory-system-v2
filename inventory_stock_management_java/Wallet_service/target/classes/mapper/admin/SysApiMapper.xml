@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysApiDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysApi">
+		<id column="id" property="id" />
+	    <result column="menu_id" property="menu_id" />	
+	    <result column="name" property="name" />	
+	    <result column="api_name" property="api_name" />	
+	    <result column="type" property="type" />	
+	    <result column="action_type" property="action_type" />	
+	    <result column="return_type" property="return_type" />	
+	    <result column="parameters" property="parameters_table" />	
+	    <result column="remark" property="remark" />	
+	    <result column="api_auth" property="api_auth" />	
+	    <result column="other_config" property="other_config" />	
+	    <result column="create_time" property="create_time" />	
+	    <result column="update_time" property="update_time" />	
+	</resultMap>
+	<sql id="Base_Column_List">
+		id,menu_id,name,api_name,type,action_type,return_type,parameters,remark,api_auth,other_config,create_time,update_time
+	</sql>
+</mapper>

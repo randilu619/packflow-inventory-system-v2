@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysMenuDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysMenu">
+		<id column="menu_id" property="menu_id" />
+		<id column="pid" property="pid" />
+		<id column="controller_name" property="controller_name" />
+		<id column="title" property="title" />
+		<id column="pk" property="pk" />
+		<id column="table_name" property="table_name" />
+		<id column="create_code" property="create_code" />
+		<id column="status" property="status" />
+		<id column="sortid" property="sortid" />
+		<id column="create_table" property="create_table" />
+		<id column="component_path" property="component_path" />
+		<id column="icon" property="icon" />
+		<id column="tab_config" property="tab_config" />
+		<id column="app_id" property="app_id" />
+		<id column="is_post" property="is_post" />
+		<id column="upload_config_id" property="upload_config_id" />
+		<id column="connect" property="connect" />
+		<id column="page_type" property="page_type" />
+		<id column="home_show" property="home_show" />
+		<id column="menu_pic" property="menu_pic" />
+		<id column="label_width" property="label_width" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		menu_id, pid, controller_name, title, pk, table_name, create_code, status, sortid, create_table, url, icon, tab_config, app_id, is_post, upload_config_id, connect, page_type, home_show, menu_pic,label_width
+	</sql>
+
+</mapper>

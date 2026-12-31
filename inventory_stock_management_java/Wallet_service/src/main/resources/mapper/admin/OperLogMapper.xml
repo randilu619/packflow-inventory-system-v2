@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.OperLogDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.OperLog">
+		<id column="oper_id" property="oper_id" />
+	    <result column="title" property="title" />	
+	    <result column="business_type" property="business_type" />	
+	    <result column="method" property="method" />	
+	    <result column="request_method" property="request_method" />	
+	    <result column="operator_type" property="operator_type" />	
+	    <result column="user_id" property="user_id" />	
+	    <result column="dept_name" property="dept_name" />	
+	    <result column="oper_url" property="oper_url" />	
+	    <result column="oper_ip" property="oper_ip" />	
+	    <result column="oper_location" property="oper_location" />	
+	    <result column="oper_param" property="oper_param" />	
+	    <result column="json_result" property="json_result" />	
+	    <result column="status" property="status" />	
+	    <result column="error_msg" property="error_msg" />	
+	    <result column="create_time" property="create_time" />	
+	</resultMap>
+	<sql id="Base_Column_List">
+		oper_id,title,business_type,method,request_method,operator_type,user_id,dept_name,oper_url,oper_ip,oper_location,oper_param,json_result,status,error_msg,create_time
+	</sql>
+</mapper>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysActionDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysAction">
+		<id column="id" property="id" />
+		<id column="menu_id" property="menu_id" />
+		<id column="name" property="name" />
+		<id column="action_name" property="action_name" />
+		<id column="type" property="type" />
+		<id column="icon" property="icon" />
+		<id column="pagesize" property="pagesize" />
+		<id column="group_button_status" property="group_button_status" />
+		<id column="list_button_status" property="list_button_status" />
+		<id column="list_button_condition" property="list_button_condition" />
+		<id column="button_color" property="button_color" />
+		<id column="fields" property="fields_table" />
+		<id column="sortid" property="sortid" />
+		<id column="orderby" property="orderby" />
+		<id column="tree_config" property="tree_config" />
+		<id column="jump" property="jump" />
+		<id column="server_create_status" property="server_create_status" />
+		<id column="vue_create_status" property="vue_create_status" />
+		<id column="cache_time" property="cache_time" />
+		<id column="api_auth" property="api_auth" />
+		<id column="img_auth" property="img_auth" />
+		<id column="sms_auth" property="sms_auth" />
+		<id column="create_dialog" property="create_dialog" />
+		<id column="create_select" property="create_select" />
+		<id column="list_filter" property="list_filter_table" />
+		<id column="tab_config" property="tab_config_table" />
+		<id column="sql" property="sql" />
+		<id column="dialog_size" property="dialog_size" />
+		<id column="status_val" property="status_val" />
+		<id column="validate" property="validate" />
+		<id column="select_type" property="select_type" />
+		<id column="table_height" property="table_height" />
+		<id column="left_tree_sql" property="left_tree_sql" />
+		<id column="with_join" property="with_join_table" />
+		<id column="other_config" property="other_config" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		id, menu_id, name, action_name, type, icon, pagesize, group_button_status,create_select,create_dialog, list_button_status,list_button_condition, button_color, fields, sortid, orderby, tree_config, jump, server_create_status, vue_create_status, cache_time, api_auth, img_auth, sms_auth, list_filter, tab_config, sql, dialog_size, status_val, validate, select_type, table_height, left_tree_sql, with_join, other_config
+	</sql>
+
+</mapper>

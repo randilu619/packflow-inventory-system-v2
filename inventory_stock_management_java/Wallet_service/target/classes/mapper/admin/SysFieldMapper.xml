@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysFieldDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysField">
+		<id column="id" property="id" />
+		<id column="menu_id" property="menu_id" />
+		<id column="title" property="title" />
+		<id column="field" property="field" />
+		<id column="type" property="type" />
+		<id column="list_show" property="list_show" />
+		<id column="search_type" property="search_type" />
+		<id column="post_status" property="post_status" />
+		<id column="create_table_field" property="create_table_field" />
+		<id column="validate" property="validate_table" />
+		<id column="rule" property="rule" />
+		<id column="sortid" property="sortid" />
+		<id column="sortable" property="sortable" />
+		<id column="show_total" property="show_total" />
+		<id column="mult_language" property="mult_language" />		
+		<id column="sql" property="sql" />
+		<id column="default_value" property="default_value" />
+		<id column="datatype" property="datatype" />
+		<id column="length" property="length" />
+		<id column="indexdata" property="indexdata" />
+		<id column="show_condition" property="show_condition" />
+		<id column="item_config" property="item_config_table" />
+		<id column="width" property="width" />
+		<id column="datetime_config" property="datetime_config" />
+		<id column="other_config" property="other_config_table" />
+		<id column="belong_table" property="belong_table" />
+		<id column="formula_id" property="formula_id" />
+		<id column="refer_module" property="refer_module" />
+		<id column="foreign_key" property="foreign_key" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		id, menu_id, title, field, type, list_show, search_type, post_status, create_table_field, validate, rule, sortid, show_total,sortable,foreign_key, mult_language,refer_module,sql, default_value, datatype, length, indexdata, show_condition, item_config, width, datetime_config, other_config,formula_id,belong_table
+	</sql>
+	
+	<select id="getColumnMapList" resultType="map">
+        select * from information_schema.columns where table_schema = (select database()) and table_name = (#{tableName})
+		order by ordinal_position
+    </select>
+    
+    <select id="getTables" resultType="map">
+        select TABLE_NAME,TABLE_COMMENT from information_schema.TABLES where TABLE_SCHEMA=(select database())
+    </select>
+    
+    <select id="getTableFields" resultType="map">
+        show full columns from ${tableName}
+    </select>
+    
+    <update id="updateBatchSortId" parameterType="Long">
+        update sys_field set sortid=id where menu_id=#{menu_id}
+    </update> 
+ 
+
+</mapper>

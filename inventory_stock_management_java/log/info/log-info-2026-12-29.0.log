@@ -1,0 +1,673 @@
+2026-12-29 08:23:07.369 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 08:23:07.383 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 18560 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 08:23:07.385 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 08:23:11.294 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:23:11.295 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 08:23:11.296 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 08:23:12.481 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 08:23:16.153 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 08:23:16.167 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 08:23:16.167 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 08:23:16.169 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 08:23:16.170 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 08:23:16.170 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 08:23:16.170 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 08:23:16.171 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@5efe5b25
+2026-12-29 08:23:16.519 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 08:23:24.107 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:23:25.186 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 08:23:25.211 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 18.673 seconds (JVM running for 32.308)
+2026-12-29 08:23:25.694 [RMI TCP Connection(2)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 08:23:25.803 [RMI TCP Connection(4)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 08:30:14.017 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 08:30:14.017 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 08:44:11.823 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:44:11.926 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 08:44:11.929 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 08:44:11.934 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 08:44:11.960 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 08:44:11.960 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:44:11.961 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 08:44:11.963 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 08:44:11.964 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 08:44:29.713 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 08:44:29.719 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 15228 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 08:44:29.720 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 08:44:32.257 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:44:32.258 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 08:44:32.258 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 08:44:32.375 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 08:44:34.983 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 08:44:34.993 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 08:44:34.993 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 08:44:34.994 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 08:44:34.994 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 08:44:34.995 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 08:44:34.995 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 08:44:34.995 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@491893f8
+2026-12-29 08:44:35.221 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 08:44:38.473 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:44:39.365 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 08:44:39.381 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 10.191 seconds (JVM running for 12.464)
+2026-12-29 08:44:39.674 [RMI TCP Connection(3)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 08:44:39.775 [RMI TCP Connection(4)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 08:45:58.305 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:45:58.404 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 08:45:58.410 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 08:45:58.415 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 08:45:58.432 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 08:45:58.433 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:45:58.433 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 08:45:58.435 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 08:45:58.438 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 08:46:05.860 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 08:46:05.866 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 13308 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 08:46:05.867 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 08:46:09.006 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:46:09.007 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 08:46:09.008 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 08:46:09.098 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 08:46:11.389 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 08:46:11.398 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 08:46:11.399 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 08:46:11.399 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 08:46:11.400 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 08:46:11.400 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 08:46:11.400 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 08:46:11.400 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@4dd1d2bb
+2026-12-29 08:46:11.614 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 08:46:14.606 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:46:15.551 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 08:46:15.568 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 10.359 seconds (JVM running for 11.156)
+2026-12-29 08:46:15.914 [RMI TCP Connection(2)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 08:46:15.919 [RMI TCP Connection(3)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 08:48:05.435 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:48:05.537 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 08:48:05.542 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 08:48:05.546 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 08:48:05.560 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 08:48:05.560 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:48:05.561 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 08:48:05.563 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 08:48:05.566 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 08:48:12.660 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 08:48:12.666 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 8320 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 08:48:12.666 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 08:48:15.072 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:48:15.073 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 08:48:15.073 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 08:48:15.147 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 08:48:17.202 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 08:48:17.211 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 08:48:17.211 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 08:48:17.212 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 08:48:17.212 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 08:48:17.213 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 08:48:17.213 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 08:48:17.213 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@4cc7e3ad
+2026-12-29 08:48:17.415 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 08:48:20.280 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:48:21.875 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 08:48:21.894 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.853 seconds (JVM running for 10.578)
+2026-12-29 08:48:22.532 [RMI TCP Connection(3)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 08:48:22.605 [RMI TCP Connection(4)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 08:49:57.187 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:49:57.289 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 08:49:57.294 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 08:49:57.298 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 08:49:57.312 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 08:49:57.312 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:49:57.313 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 08:49:57.315 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 08:49:57.317 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 08:50:05.824 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 08:50:05.836 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 1132 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 08:50:05.837 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 08:50:09.281 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:50:09.282 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 08:50:09.282 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 08:50:09.368 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 08:50:11.795 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 08:50:11.806 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 08:50:11.806 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 08:50:11.807 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 08:50:11.807 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 08:50:11.808 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 08:50:11.808 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 08:50:11.808 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@2f07930a
+2026-12-29 08:50:12.115 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 08:50:18.643 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:50:20.539 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 08:50:20.583 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 15.545 seconds (JVM running for 16.623)
+2026-12-29 08:50:20.760 [RMI TCP Connection(1)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 08:50:20.908 [RMI TCP Connection(3)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 08:51:26.364 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:51:26.463 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 08:51:26.469 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 08:51:26.472 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 08:51:26.490 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 08:51:26.490 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 08:51:26.490 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 08:51:26.492 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 08:51:26.494 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 08:51:33.943 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 08:51:33.949 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 23184 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 08:51:33.950 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 08:51:36.335 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:51:36.336 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 08:51:36.336 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 08:51:36.408 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 08:51:38.591 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 08:51:38.601 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 08:51:38.601 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 08:51:38.602 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 08:51:38.603 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 08:51:38.603 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 08:51:38.603 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 08:51:38.603 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@58b8f9e3
+2026-12-29 08:51:38.848 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 08:51:42.331 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 08:51:43.439 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 08:51:43.457 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 10.102 seconds (JVM running for 10.827)
+2026-12-29 08:51:44.057 [RMI TCP Connection(1)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 08:51:44.136 [RMI TCP Connection(4)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 09:04:42.118 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 09:04:42.118 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 09:11:46.776 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 09:11:46.878 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 09:11:46.881 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 09:11:46.885 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 09:11:46.905 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 09:11:46.906 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 09:11:46.906 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 09:11:46.908 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 09:11:46.908 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 09:11:55.228 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 09:11:55.237 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 13932 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 09:11:55.238 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 09:11:58.267 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 09:11:58.268 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 09:11:58.268 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 09:11:58.351 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 09:12:01.096 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 09:12:01.105 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 09:12:01.105 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 09:12:01.106 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 09:12:01.106 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 09:12:01.106 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 09:12:01.106 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 09:12:01.107 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@58b8f9e3
+2026-12-29 09:12:01.317 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 09:12:04.305 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 09:12:05.214 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 09:12:05.231 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 10.613 seconds (JVM running for 11.437)
+2026-12-29 09:12:05.592 [RMI TCP Connection(1)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 09:12:05.678 [RMI TCP Connection(3)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 09:25:29.130 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 09:25:29.230 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 09:25:29.237 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 09:25:29.241 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 09:25:29.258 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 09:25:29.259 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 09:25:29.260 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 09:25:29.262 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 09:25:29.264 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 09:25:39.643 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 09:25:39.650 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 2828 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 09:25:39.651 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 09:25:42.549 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 09:25:42.550 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 09:25:42.550 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 09:25:42.641 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 09:25:44.831 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 09:25:44.840 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 09:25:44.841 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 09:25:44.841 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 09:25:44.842 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 09:25:44.842 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 09:25:44.842 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 09:25:44.842 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@4a4b288a
+2026-12-29 09:25:45.105 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 09:25:50.235 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 09:25:52.166 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 09:25:52.194 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 13.253 seconds (JVM running for 14.143)
+2026-12-29 09:25:52.754 [RMI TCP Connection(1)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 09:25:53.197 [RMI TCP Connection(4)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 09:36:22.000 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 09:36:22.098 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 09:36:22.100 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 09:36:22.104 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 09:36:22.121 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 09:36:22.121 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 09:36:22.122 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 09:36:22.124 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 09:36:22.125 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 09:36:29.873 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 09:36:29.880 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 8628 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 09:36:29.880 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 09:36:32.243 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 09:36:32.244 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 09:36:32.244 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 09:36:32.319 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 09:36:34.433 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 09:36:34.442 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 09:36:34.443 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 09:36:34.443 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 09:36:34.444 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 09:36:34.444 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 09:36:34.444 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 09:36:34.444 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@58b8f9e3
+2026-12-29 09:36:34.641 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 09:36:38.512 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 09:36:40.652 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 09:36:40.690 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 11.395 seconds (JVM running for 12.156)
+2026-12-29 09:36:41.279 [RMI TCP Connection(3)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 09:36:41.417 [RMI TCP Connection(4)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 09:51:00.083 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 09:52:00.517 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:52:00.531 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:52:21.167 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:52:21.193 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:52:26.583 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:52:49.864 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:52:49.890 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:53:34.857 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:55:02.838 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:56:25.854 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:56:25.914 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:56:35.085 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 09:56:35.157 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:02:55.692 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:02:55.790 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:02:55.793 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:02:55.797 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:02:55.816 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:02:55.817 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:02:55.817 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:02:55.819 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:02:55.820 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:03:04.444 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:03:04.451 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 13784 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:03:04.451 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:03:07.222 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:03:07.223 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:03:07.223 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:03:07.314 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:03:09.548 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:03:09.558 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:03:09.558 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:03:09.559 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:03:09.559 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:03:09.560 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:03:09.560 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:03:09.560 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@3d235635
+2026-12-29 10:03:09.790 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:03:15.134 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:03:16.879 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:03:16.909 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 13.152 seconds (JVM running for 14.151)
+2026-12-29 10:03:17.224 [RMI TCP Connection(1)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:03:17.381 [RMI TCP Connection(3)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:08:12.141 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:08:12.252 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:08:12.258 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:08:12.263 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:08:12.282 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:08:12.283 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:08:12.283 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:08:12.301 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:08:12.303 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:08:19.083 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:08:19.086 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 1972 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:08:19.087 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:08:21.464 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:08:21.465 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:08:21.465 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:08:21.540 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:08:23.636 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:08:23.646 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:08:23.646 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:08:23.647 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:08:23.647 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:08:23.647 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:08:23.648 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:08:23.648 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@44a93f8a
+2026-12-29 10:08:23.849 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:08:26.735 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:08:27.809 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:08:27.827 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.389 seconds (JVM running for 10.173)
+2026-12-29 10:08:28.542 [RMI TCP Connection(3)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:08:28.703 [RMI TCP Connection(5)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:21:34.737 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:21:34.834 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:21:34.837 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:21:34.841 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:21:34.859 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:21:34.859 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:21:34.860 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:21:34.862 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:21:34.862 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:21:38.641 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:21:38.654 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 8272 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:21:38.654 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:21:41.298 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:21:41.299 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:21:41.299 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:21:41.405 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:21:44.218 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:21:44.228 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:21:44.228 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:21:44.230 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:21:44.230 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:21:44.231 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:21:44.231 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:21:44.231 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@1f0e2bdc
+2026-12-29 10:21:44.484 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:21:49.934 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:21:51.792 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:21:51.816 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 14.031 seconds (JVM running for 14.92)
+2026-12-29 10:21:52.304 [RMI TCP Connection(1)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:21:52.692 [RMI TCP Connection(4)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:29:54.947 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:29:55.056 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:29:55.064 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:29:55.068 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:29:55.085 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:29:55.086 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:29:55.086 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:29:55.088 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:29:55.091 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:30:02.150 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:30:02.159 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 14108 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:30:02.159 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:30:04.693 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:30:04.694 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:30:04.694 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:30:04.781 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:30:06.938 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:30:06.947 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:30:06.947 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:30:06.948 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:30:06.949 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:30:06.949 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:30:06.950 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:30:06.951 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@44a93f8a
+2026-12-29 10:30:07.151 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:30:10.069 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:30:10.991 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:30:11.009 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.48 seconds (JVM running for 10.262)
+2026-12-29 10:30:11.520 [RMI TCP Connection(1)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:30:11.703 [RMI TCP Connection(4)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:32:39.894 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:32:40.000 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:32:40.005 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:32:40.009 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:32:40.025 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:32:40.025 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:32:40.026 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:32:40.028 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:32:40.030 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:32:46.684 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:32:46.690 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 1900 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:32:46.691 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:32:49.135 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:32:49.136 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:32:49.136 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:32:49.208 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:32:51.310 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:32:51.320 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:32:51.320 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:32:51.321 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:32:51.322 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:32:51.322 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:32:51.322 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:32:51.323 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@44a93f8a
+2026-12-29 10:32:51.530 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:32:54.441 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:32:55.377 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:32:55.393 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.328 seconds (JVM running for 10.07)
+2026-12-29 10:32:55.698 [RMI TCP Connection(3)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:32:55.791 [RMI TCP Connection(4)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:33:34.831 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 10:33:55.955 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:33:56.029 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:34:09.462 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:34:18.249 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:34:25.774 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:40:13.608 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:40:13.701 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:40:13.707 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:40:13.711 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:40:13.727 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:40:13.727 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:40:13.728 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:40:13.730 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:40:13.733 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:40:20.751 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:40:20.762 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 1768 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:40:20.762 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:40:23.206 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:40:23.207 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:40:23.207 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:40:23.281 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:40:25.466 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:40:25.475 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:40:25.475 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:40:25.476 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:40:25.477 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:40:25.477 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:40:25.477 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:40:25.477 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@44a93f8a
+2026-12-29 10:40:25.669 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:40:28.545 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:40:29.466 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:40:29.483 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.37 seconds (JVM running for 10.131)
+2026-12-29 10:40:29.605 [RMI TCP Connection(2)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:40:29.699 [RMI TCP Connection(3)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:41:04.851 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:41:39.776 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:41:39.944 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:41:53.707 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:41:53.802 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:41:57.513 [http-nio-8082-exec-8] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:41:59.215 [http-nio-8082-exec-1] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:42:10.060 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:42:10.120 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:42:18.614 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:48:01.730 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:48:01.842 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 10:48:01.848 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 10:48:01.852 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 10:48:01.869 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 10:48:01.869 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 10:48:01.869 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 10:48:01.871 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 10:48:01.873 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 10:48:09.024 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 10:48:09.031 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 17008 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 10:48:09.031 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 10:48:11.391 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:48:11.392 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 10:48:11.392 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 10:48:11.467 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 10:48:13.551 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 10:48:13.561 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 10:48:13.562 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 10:48:13.562 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 10:48:13.563 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 10:48:13.564 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 10:48:13.564 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 10:48:13.564 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@44a93f8a
+2026-12-29 10:48:13.773 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 10:48:16.749 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 10:48:17.768 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 10:48:17.786 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.374 seconds (JVM running for 10.167)
+2026-12-29 10:48:18.002 [RMI TCP Connection(3)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 10:48:18.078 [RMI TCP Connection(4)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 10:48:41.424 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 10:48:50.237 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:48:52.031 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:50:30.311 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:50:37.963 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:53:02.815 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 10:53:35.273 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:02:20.303 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 11:02:20.401 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closing ...
+2026-12-29 11:02:20.404 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} closed
+2026-12-29 11:02:20.410 [SpringApplicationShutdownHook] INFO  sys-user - ====关闭后台任务任务线程池====
+2026-12-29 11:02:20.426 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-12-29 11:02:20.426 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-12-29 11:02:20.428 [SpringApplicationShutdownHook] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-12-29 11:02:20.429 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2026-12-29 11:02:20.430 [SpringApplicationShutdownHook] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2026-12-29 11:02:27.122 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.0.Final
+2026-12-29 11:02:27.126 [main] INFO  com.wonder.WalletAdminApplication - Starting WalletAdminApplication using Java 1.8.0_514 on DESKTOP-A2SD5QP with PID 12192 (C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java\Wallet_admin\target\classes started by Wonder in C:\Projects\Trainee Init\Trainee Init\inventory_stock_management_java)
+2026-12-29 11:02:27.126 [main] INFO  com.wonder.WalletAdminApplication - The following profiles are active: druid
+2026-12-29 11:02:29.474 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8082"]
+2026-12-29 11:02:29.475 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-29 11:02:29.475 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+2026-12-29 11:02:29.549 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-29 11:02:31.637 [main] INFO  org.quartz.impl.StdSchedulerFactory - Using default implementation for ThreadExecutor
+2026-12-29 11:02:31.646 [main] INFO  org.quartz.core.SchedulerSignalerImpl - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-12-29 11:02:31.646 [main] INFO  org.quartz.core.QuartzScheduler - Quartz Scheduler v.2.3.2 created.
+2026-12-29 11:02:31.647 [main] INFO  org.quartz.simpl.RAMJobStore - RAMJobStore initialized.
+2026-12-29 11:02:31.647 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-12-29 11:02:31.648 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-12-29 11:02:31.648 [main] INFO  org.quartz.impl.StdSchedulerFactory - Quartz scheduler version: 2.3.2
+2026-12-29 11:02:31.648 [main] INFO  org.quartz.core.QuartzScheduler - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@1846ad0f
+2026-12-29 11:02:31.857 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2026-12-29 11:02:34.717 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8082"]
+2026-12-29 11:02:35.800 [main] INFO  org.quartz.core.QuartzScheduler - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-12-29 11:02:35.818 [main] INFO  com.wonder.WalletAdminApplication - Started WalletAdminApplication in 9.296 seconds (JVM running for 10.011)
+2026-12-29 11:02:36.259 [RMI TCP Connection(1)-192.168.1.84] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29 11:02:36.345 [RMI TCP Connection(4)-192.168.1.84] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-2} inited
+2026-12-29 11:04:45.934 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 11:04:47.802 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:04:51.889 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:18:57.590 [http-nio-8082-exec-10] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:26:46.138 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 11:26:46.144 [http-nio-8082-exec-3] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 11:35:08.563 [http-nio-8082-exec-9] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:35:08.563 [http-nio-8082-exec-2] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:36:06.816 [http-nio-8082-exec-4] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:43:58.649 [http-nio-8082-exec-5] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE SET for inv:products:all:v2 (10 products, TTL 15 mins)
+2026-12-29 11:44:43.868 [http-nio-8082-exec-7] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2
+2026-12-29 11:45:07.091 [http-nio-8082-exec-6] INFO  com.wonder.app.service.impl.ProductsServiceImpl - Redis CACHE HIT for inv:products:all:v2

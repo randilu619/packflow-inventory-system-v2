@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysRoleDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysRole">
+		<id column="role_id" property="role_id" />
+		<id column="name" property="name" />
+		<id column="status" property="status" />
+		<id column="pid" property="pid" />
+		<id column="description" property="description" />
+		<id column="access" property="access_table" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		role_id, name, status, pid, description, access
+	</sql>
+
+</mapper>

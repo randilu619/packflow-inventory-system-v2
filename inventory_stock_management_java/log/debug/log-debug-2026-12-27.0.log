@@ -1,0 +1,438 @@
+2026-12-24 08:29:38.150 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-24 08:29:56.098 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-24 08:29:56.982 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-24 08:29:57.065 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 09:26:13.153 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 09:26:13.354 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 09:26:23.545 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 09:26:23.594 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 09:26:24.263 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 09:26:24.328 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 09:26:24.663 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 09:26:24.777 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 09:31:34.391 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 09:31:41.436 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 09:31:41.742 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 09:31:41.781 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 09:36:01.092 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 09:36:05.807 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 09:36:06.108 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 09:36:06.129 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 09:41:17.658 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 09:41:21.965 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 09:41:22.077 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 09:41:22.231 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 11:04:55.248 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:04:55.257 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:04:55.262 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.262 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.305 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:04:55.305 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:04:55.356 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==>  Preparing: SELECT id,sku,name,description,image_url,category_id,unit_price,reorder_level,status,created_at,updated_at FROM sn_products ORDER BY id DESC
+2026-12-27 11:04:55.357 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.358 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==>  Preparing: SELECT id,sku,name,description,image_url,category_id,unit_price,reorder_level,status,created_at,updated_at FROM sn_products ORDER BY id DESC
+2026-12-27 11:04:55.359 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.376 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.ProductsDao.selectList - <==      Total: 10
+2026-12-27 11:04:55.376 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.ProductsDao.selectList - <==      Total: 10
+2026-12-27 11:04:55.452 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:04:55.452 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:04:55.453 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.453 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.457 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:04:55.457 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:04:55.471 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:04:55.471 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:04:55.471 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.471 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.480 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:04:55.480 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:04:55.491 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:04:55.491 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:04:55.491 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.491 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:04:55.500 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:04:55.500 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:07.843 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:07.845 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.850 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:07.900 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:07.902 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.904 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:07.905 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:07.905 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.907 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:07.907 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.908 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:07.911 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:07.919 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:07.919 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:07.922 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.923 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.926 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:07.927 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:07.930 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:07.932 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.936 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:07.938 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:07.938 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:07.943 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:33.392 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:33.392 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:33.394 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:33.398 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:33.398 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:33.400 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:33.401 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:33.402 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:33.404 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:33.405 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:33.406 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:33.408 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:35.262 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:35.263 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:35.265 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:35.267 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:35.268 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:35.269 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:35.271 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:35.271 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:35.273 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:35.275 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:35.276 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:35.279 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:36.916 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:36.917 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:36.919 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:36.923 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:36.923 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:36.925 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:36.928 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:36.928 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:36.930 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:36.932 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:36.933 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:36.935 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:39.731 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:39.733 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:39.734 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:39.738 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:39.738 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:39.739 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:39.741 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:39.741 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:39.743 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:39.744 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:39.745 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:39.746 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:43.102 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:43.103 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:43.104 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:43.109 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:43.110 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:43.112 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:43.114 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:43.115 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:43.116 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:43.117 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:43.119 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:43.122 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:44.546 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:44.547 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:44.552 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:44.556 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:44.556 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:44.558 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:44.559 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:44.560 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:44.561 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:44.562 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:44.563 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:44.564 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:45.614 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:45.615 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:45.616 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:45.621 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:45.621 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:45.623 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:45.624 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:45.626 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:45.628 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:45.630 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:45.630 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:45.632 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:46.769 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:46.770 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:46.770 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:46.774 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:46.775 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:46.775 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:46.778 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:46.779 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:46.780 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:46.782 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:46.783 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:46.785 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:50.703 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:50.704 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:50.705 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:50.707 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:50.708 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:50.709 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:50.710 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:50.710 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:50.711 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:50.713 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:50.713 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:50.713 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:05:52.562 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:05:52.564 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:52.565 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:05:52.570 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:05:52.570 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:05:52.572 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:05:52.573 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:05:52.574 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:05:52.575 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:05:52.577 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:05:52.578 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:05:52.579 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:08:15.911 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:15.911 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:15.918 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:23.295 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:23.296 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:23.297 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:23.300 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:23.301 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:23.304 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:23.306 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:08:23.307 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:08:23.309 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:08:23.310 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:08:23.310 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:08:23.312 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:08:26.193 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:26.195 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:26.196 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:26.199 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:26.200 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:26.201 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:26.201 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:08:26.202 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:08:26.203 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:08:26.204 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:08:26.205 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:08:26.206 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:08:28.703 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:28.704 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:28.706 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:28.707 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:28.708 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:28.709 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:28.711 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:08:28.711 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:08:28.713 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:08:28.714 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:08:28.714 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:08:28.716 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:08:29.644 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:29.645 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:29.646 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:31.075 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:31.076 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.077 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:31.082 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:31.083 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.083 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:31.084 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:08:31.084 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.085 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:08:31.086 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:08:31.088 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.089 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:08:31.954 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:31.954 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.956 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:31.959 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:31.959 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.961 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:31.962 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:08:31.962 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.963 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:08:31.965 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:08:31.965 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:08:31.966 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:08:33.088 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 11:08:33.089 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:33.090 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 11:08:33.094 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 11:08:33.095 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 11:08:33.097 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 11:08:33.099 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC
+2026-12-27 11:08:33.100 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - ==> Parameters: 
+2026-12-27 11:08:33.101 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectList - <==      Total: 11
+2026-12-27 11:08:33.104 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC
+2026-12-27 11:08:33.104 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - ==> Parameters: 
+2026-12-27 11:08:33.106 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectList - <==      Total: 21
+2026-12-27 11:16:36.218 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 11:16:42.373 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 11:16:42.654 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 11:16:42.680 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 11:17:23.746 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectCount - ==>  Preparing: SELECT COUNT( * ) FROM sn_user WHERE (email = ?)
+2026-12-27 11:17:23.752 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectCount - ==> Parameters: pavani1@gmail.com(String)
+2026-12-27 11:17:23.760 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectCount - <==      Total: 1
+2026-12-27 11:17:23.918 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO sn_user ( full_name, email, password_hash, role ) VALUES ( ?, ?, ?, ? )
+2026-12-27 11:17:23.947 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.insert - ==> Parameters: pavani rathanayaka(String), pavani1@gmail.com(String), $2a$10$Qc2dQkKqJCVIzhHP2363C.hnxcF.xfSfLaKV7DD/viXe9obVm9xE6(String), Branch Requester(String)
+2026-12-27 11:17:23.956 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.insert - <==    Updates: 1
+2026-12-27 11:20:29.717 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.selectCount - ==>  Preparing: SELECT COUNT( * ) FROM sn_user WHERE (email = ?)
+2026-12-27 11:20:29.718 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.selectCount - ==> Parameters: nethul@gmail.com(String)
+2026-12-27 11:20:29.724 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.selectCount - <==      Total: 1
+2026-12-27 11:20:29.827 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO sn_user ( full_name, email, password_hash, role ) VALUES ( ?, ?, ?, ? )
+2026-12-27 11:20:29.829 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.insert - ==> Parameters: nethul(String), nethul@gmail.com(String), $2a$10$6B7LF8Cfxa6mOg9ZK5haleAEQ2DS3BNIz6UMzr62dq4TEo78PFOUa(String), Sales Rep(String)
+2026-12-27 11:20:29.836 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.insert - <==    Updates: 1
+2026-12-27 11:20:38.813 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==>  Preparing: SELECT id,full_name AS fullName,email,phone,password_hash AS passwordHash,role,created_at AS createdAt,updated_at AS updatedAt FROM sn_user WHERE (email = ? OR phone = ?) LIMIT 1
+2026-12-27 11:20:38.830 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==> Parameters: nethul@gmail.com(String), nethul@gmail.com(String)
+2026-12-27 11:20:38.844 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.UserMapper.selectList - <==      Total: 1
+2026-12-27 11:24:01.193 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 11:24:06.266 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 11:24:06.534 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 11:24:06.558 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 11:25:10.069 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==>  Preparing: SELECT id,full_name AS fullName,email,phone,password_hash AS passwordHash,role,created_at AS createdAt,updated_at AS updatedAt FROM sn_user WHERE (email = ? OR phone = ?) LIMIT 1
+2026-12-27 11:25:10.073 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==> Parameters: nethul@gmail.com(String), nethul@gmail.com(String)
+2026-12-27 11:25:10.083 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.UserMapper.selectList - <==      Total: 1
+2026-12-27 11:25:17.797 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==>  Preparing: SELECT id,full_name AS fullName,email,phone,password_hash AS passwordHash,role,created_at AS createdAt,updated_at AS updatedAt FROM sn_user WHERE (email = ? OR phone = ?) LIMIT 1
+2026-12-27 11:25:17.799 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==> Parameters: nethul@gmail.com(String), nethul@gmail.com(String)
+2026-12-27 11:25:17.801 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectList - <==      Total: 1
+2026-12-27 11:27:17.628 [http-nio-8082-exec-4] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Inventory/index: JWT expired at 2026-12-27T05:45:48Z. Current time: 2026-12-27T05:57:17Z, a difference of 689622 milliseconds.  Allowed clock skew: 0 milliseconds.
+2026-12-27 11:27:17.660 [http-nio-8082-exec-6] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Inventory/index: JWT expired at 2026-12-27T05:45:48Z. Current time: 2026-12-27T05:57:17Z, a difference of 689660 milliseconds.  Allowed clock skew: 0 milliseconds.
+2026-12-27 11:29:57.024 [http-nio-8082-exec-1] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Products/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.024 [http-nio-8082-exec-2] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Products/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.037 [http-nio-8082-exec-4] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Categories/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.037 [http-nio-8082-exec-3] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Categories/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.046 [http-nio-8082-exec-6] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Warehouses/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.046 [http-nio-8082-exec-5] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Warehouses/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.053 [http-nio-8082-exec-8] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/WarehouseStock/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.053 [http-nio-8082-exec-7] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/WarehouseStock/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.064 [http-nio-8082-exec-10] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/StockMovements/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:29:57.065 [http-nio-8082-exec-9] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/StockMovements/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.010 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==>  Preparing: SELECT id,full_name AS fullName,email,phone,password_hash AS passwordHash,role,created_at AS createdAt,updated_at AS updatedAt FROM sn_user WHERE (email = ? OR phone = ?) LIMIT 1
+2026-12-27 11:30:33.011 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectList - ==> Parameters: nethul@gmail.com(String), nethul@gmail.com(String)
+2026-12-27 11:30:33.018 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.UserMapper.selectList - <==      Total: 1
+2026-12-27 11:30:33.153 [http-nio-8082-exec-4] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Products/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.154 [http-nio-8082-exec-2] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Products/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.166 [http-nio-8082-exec-5] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Categories/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.166 [http-nio-8082-exec-3] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Categories/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.178 [http-nio-8082-exec-6] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Warehouses/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.178 [http-nio-8082-exec-7] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/Warehouses/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.190 [http-nio-8082-exec-8] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/WarehouseStock/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.190 [http-nio-8082-exec-9] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/WarehouseStock/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.200 [http-nio-8082-exec-10] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/StockMovements/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:30:33.200 [http-nio-8082-exec-1] DEBUG com.wonder.security.JwtAuthFilter - JWT validation failed for /app/StockMovements/index: JWT strings must contain exactly 2 period characters. Found: 0
+2026-12-27 11:38:15.648 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 11:38:20.827 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 11:38:21.086 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 11:38:21.110 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 11:41:54.315 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 11:41:59.421 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 11:41:59.683 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 11:41:59.709 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 13:10:18.112 [main] DEBUG com.wonder.WalletAdminApplication - Running with Spring Boot v2.5.9, Spring v5.3.15
+2026-12-27 13:10:22.883 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==>  Preparing: SELECT job_id,job_name,job_group,module,invoke_target,cron_expression,misfire_policy,concurrent,status,create_by,create_time,update_by,update_time,remark,version FROM sys_job WHERE (module = ?)
+2026-12-27 13:10:23.149 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - ==> Parameters: AdminLocal(String)
+2026-12-27 13:10:23.176 [main] DEBUG com.wonder.admin.mapper.JobDao.selectList - <==      Total: 0
+2026-12-27 13:10:37.598 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==>  Preparing: SELECT id,sku,name,description,image_url,category_id,unit_price,reorder_level,status,created_at,updated_at FROM sn_products ORDER BY id DESC
+2026-12-27 13:10:37.598 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==>  Preparing: SELECT id,sku,name,description,image_url,category_id,unit_price,reorder_level,status,created_at,updated_at FROM sn_products ORDER BY id DESC
+2026-12-27 13:10:37.602 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==> Parameters: 
+2026-12-27 13:10:37.602 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==> Parameters: 
+2026-12-27 13:10:37.614 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.ProductsDao.selectList - <==      Total: 10
+2026-12-27 13:10:37.614 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.ProductsDao.selectList - <==      Total: 10
+2026-12-27 13:10:37.717 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 13:10:37.717 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 13:10:37.718 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 13:10:37.718 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 13:10:37.724 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 13:10:37.724 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 13:10:37.748 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 13:10:37.748 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 13:10:37.748 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 13:10:37.748 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 13:10:37.752 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 13:10:37.752 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 13:10:37.821 [http-nio-8082-exec-8] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_warehouse_stock
+2026-12-27 13:10:37.821 [http-nio-8082-exec-7] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_warehouse_stock
+2026-12-27 13:10:37.822 [http-nio-8082-exec-8] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 13:10:37.822 [http-nio-8082-exec-7] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 13:10:37.825 [http-nio-8082-exec-8] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 13:10:37.825 [http-nio-8082-exec-7] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 13:10:37.830 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC LIMIT ?
+2026-12-27 13:10:37.830 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC LIMIT ?
+2026-12-27 13:10:37.833 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 13:10:37.833 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 13:10:37.838 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - <==      Total: 11
+2026-12-27 13:10:37.838 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - <==      Total: 11
+2026-12-27 13:10:37.866 [http-nio-8082-exec-10] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_stock_movements
+2026-12-27 13:10:37.866 [http-nio-8082-exec-9] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_stock_movements
+2026-12-27 13:10:37.867 [http-nio-8082-exec-10] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 13:10:37.867 [http-nio-8082-exec-9] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 13:10:37.870 [http-nio-8082-exec-9] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 13:10:37.870 [http-nio-8082-exec-10] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 13:10:37.870 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC LIMIT ?
+2026-12-27 13:10:37.871 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC LIMIT ?
+2026-12-27 13:10:37.871 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 13:10:37.871 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 13:10:37.879 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - <==      Total: 21
+2026-12-27 13:10:37.880 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - <==      Total: 21
+2026-12-27 13:10:45.438 [http-nio-8082-exec-3] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_warehouse_stock
+2026-12-27 13:10:45.440 [http-nio-8082-exec-3] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 13:10:45.442 [http-nio-8082-exec-3] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 13:10:45.444 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC LIMIT ?
+2026-12-27 13:10:45.445 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 13:10:45.447 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - <==      Total: 11
+2026-12-27 13:10:45.463 [http-nio-8082-exec-6] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_stock_movements
+2026-12-27 13:10:45.464 [http-nio-8082-exec-6] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 13:10:45.466 [http-nio-8082-exec-6] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 13:10:45.467 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC LIMIT ?
+2026-12-27 13:10:45.467 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 13:10:45.471 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - <==      Total: 21
+2026-12-27 18:18:20.562 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==>  Preparing: SELECT id,sku,name,description,image_url,category_id,unit_price,reorder_level,status,created_at,updated_at FROM sn_products ORDER BY id DESC
+2026-12-27 18:18:20.563 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==> Parameters: 
+2026-12-27 18:18:20.575 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==>  Preparing: SELECT id,sku,name,description,image_url,category_id,unit_price,reorder_level,status,created_at,updated_at FROM sn_products ORDER BY id DESC
+2026-12-27 18:18:20.576 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.ProductsDao.selectList - ==> Parameters: 
+2026-12-27 18:18:20.581 [http-nio-8082-exec-8] DEBUG com.wonder.app.mapper.ProductsDao.selectList - <==      Total: 10
+2026-12-27 18:18:20.589 [http-nio-8082-exec-5] DEBUG com.wonder.app.mapper.ProductsDao.selectList - <==      Total: 10
+2026-12-27 18:18:20.741 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 18:18:20.741 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 18:18:20.745 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==>  Preparing: SELECT id,name,description,image_url,created_at,updated_at FROM sn_categories ORDER BY id DESC
+2026-12-27 18:18:20.745 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - ==> Parameters: 
+2026-12-27 18:18:20.750 [http-nio-8082-exec-7] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 18:18:20.751 [http-nio-8082-exec-9] DEBUG com.wonder.app.mapper.CategoriesDao.selectList - <==      Total: 7
+2026-12-27 18:18:20.850 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 18:18:20.852 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 18:18:20.857 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==>  Preparing: SELECT id,code,name,location,status,created_at,updated_at FROM sn_warehouses ORDER BY id DESC
+2026-12-27 18:18:20.858 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - ==> Parameters: 
+2026-12-27 18:18:20.858 [http-nio-8082-exec-10] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 18:18:20.862 [http-nio-8082-exec-1] DEBUG com.wonder.app.mapper.WarehousesDao.selectList - <==      Total: 4
+2026-12-27 18:18:20.899 [http-nio-8082-exec-2] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_warehouse_stock
+2026-12-27 18:18:20.900 [http-nio-8082-exec-2] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 18:18:20.904 [http-nio-8082-exec-4] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_warehouse_stock
+2026-12-27 18:18:20.904 [http-nio-8082-exec-4] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 18:18:20.905 [http-nio-8082-exec-2] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 18:18:20.906 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC LIMIT ?
+2026-12-27 18:18:20.906 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 18:18:20.906 [http-nio-8082-exec-4] DEBUG c.w.a.mapper.WarehouseStockDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 18:18:20.907 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,quantity,reserved_quantity,version,updated_at FROM sn_warehouse_stock ORDER BY id DESC LIMIT ?
+2026-12-27 18:18:20.908 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 18:18:20.908 [http-nio-8082-exec-2] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - <==      Total: 11
+2026-12-27 18:18:20.911 [http-nio-8082-exec-4] DEBUG com.wonder.app.mapper.WarehouseStockDao.selectPage - <==      Total: 11
+2026-12-27 18:18:20.933 [http-nio-8082-exec-3] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_stock_movements
+2026-12-27 18:18:20.933 [http-nio-8082-exec-6] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sn_stock_movements
+2026-12-27 18:18:20.934 [http-nio-8082-exec-6] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 18:18:20.934 [http-nio-8082-exec-3] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - ==> Parameters: 
+2026-12-27 18:18:20.936 [http-nio-8082-exec-6] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 18:18:20.937 [http-nio-8082-exec-3] DEBUG c.w.a.mapper.StockMovementsDao.selectPage_mpCount - <==      Total: 1
+2026-12-27 18:18:20.937 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC LIMIT ?
+2026-12-27 18:18:20.938 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==>  Preparing: SELECT id,product_id,warehouse_id,movement_type,quantity_delta,reference_code,note,created_at FROM sn_stock_movements ORDER BY id DESC LIMIT ?
+2026-12-27 18:18:20.938 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 18:18:20.940 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - ==> Parameters: 200(Long)
+2026-12-27 18:18:20.941 [http-nio-8082-exec-6] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - <==      Total: 21
+2026-12-27 18:18:20.944 [http-nio-8082-exec-3] DEBUG com.wonder.app.mapper.StockMovementsDao.selectPage - <==      Total: 21

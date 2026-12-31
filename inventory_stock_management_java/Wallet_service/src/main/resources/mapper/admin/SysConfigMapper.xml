@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wonder.admin.mapper.SysConfigDao">
+
+	<resultMap id="BaseResultMap" type="com.wonder.admin.domain.SysConfig">
+		<id column="id" property="id" />
+		<id column="name" property="name" />
+		<id column="data" property="data" />
+	</resultMap>
+	<sql id="Base_Column_List">
+		id, name, data
+	</sql>
+
+</mapper>
